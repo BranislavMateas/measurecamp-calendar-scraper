@@ -519,6 +519,26 @@
       "venue": "Talent Garden",
       "address": "Calle Juan de Mariana 15, 28045 Madrid, Spain",
       "last_updated": "2026-11-25T09:18:36.815785Z"
+    },
+    {
+      "id": "melbourne-2027",
+      "city": "Melbourne",
+      "url": "https://melbourne.measurecamp.org",
+      "date": "2027-03-13",
+      "time": "9:00",
+      "venue": "Google Melbourne",
+      "address": "695 Collins Street, Melbourne3000",
+      "last_updated": "2026-12-09T12:05:03.730808Z"
+    },
+    {
+      "id": "split-2027",
+      "city": "Split",
+      "url": "http://split.measurecamp.org/",
+      "date": "2027-05-22",
+      "time": "9:00",
+      "venue": "MEDILS",
+      "address": "\u0160etali\u0161te Ivana Me\u0161trovi\u0107a 45, Split",
+      "last_updated": "2026-12-09T12:05:03.730858Z"
     }
   ]
 }
