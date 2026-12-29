@@ -539,6 +539,16 @@
       "venue": "MEDILS",
       "address": "\u0160etali\u0161te Ivana Me\u0161trovi\u0107a 45, Split",
       "last_updated": "2026-12-09T12:05:03.730858Z"
+    },
+    {
+      "id": "los-angeles-2027",
+      "city": "Los Angeles",
+      "url": "http://losangeles.measurecamp.org",
+      "date": "2027-05-22",
+      "time": "9:00",
+      "venue": "TBD",
+      "address": "",
+      "last_updated": "2026-12-29T07:46:39.410793Z"
     }
   ]
 }
